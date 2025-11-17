@@ -4,7 +4,7 @@ This repository contains a Python script that displays a rotating donut in ASCII
 
 ## Contents
 
-- `donut.py`: The main script that generates the 3D donut animation in the console.
+- `main_3d_Donut.py`: The main script that generates the 3D donut animation in the console.
 
 ## Objective
 
