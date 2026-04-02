@@ -4,7 +4,7 @@ import sys
 
 width = 80
 height = 40
-# Radius
+
 R = 2
 r = 1
 #  Rotation angles
@@ -68,7 +68,7 @@ https://chat.deepseek.com/share/vactd5kmd9vi4tdnjd for more
 What we want to obtain: brightness = normal · light """
 
 
-chars = ".,-~:;=!*#$C@0D>E"  # Dark -> Light
+chars = ".,-~:;=!*#$C@0D>E"  
 
 
 def normalize(v):
@@ -110,11 +110,6 @@ def intensity_to_char(intensity, chars=chars):
 
 """  Double loop θ/φ: theta goes from 0 to 360deg, it defines each frame 
 At each value of phi we draw a point(x,y,z) in 3D, which will be project in 2d (x,y)"""
-
-
-# Nombre de sections
-n_theta = int((2*math.pi) / step_theta)
-n_phi = int((2*math.pi) / step_phi)
 
 # Pre-calculation of basic positions (variant B)
 base_points = []  # list of tuples (x, y, z, nx, ny, nz)
