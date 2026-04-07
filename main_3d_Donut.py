@@ -68,7 +68,7 @@ https://chat.deepseek.com/share/vactd5kmd9vi4tdnjd for more
 What we want to obtain: brightness = normal · light """
 
 
-chars = ".,-~:;=!*#$C@0D>E"  # Dark -> Light
+chars = ".,-~:;=!?*#$C@0&"  # Dark -> Light
 
 
 def normalize(v):
